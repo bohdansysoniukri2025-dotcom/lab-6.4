@@ -1,0 +1,5 @@
+---
+triple:          'arm64-apple-darwin'
+binary-path:     '/Users/bod1a/student/6.4.2/6.4.2'
+relocations:     []
+...
